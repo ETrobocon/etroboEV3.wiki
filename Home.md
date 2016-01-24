@@ -32,7 +32,7 @@ Copyright(C) 2015 ETロボコン実行委員会, All rights reserved.
 
 EV3way | ETrikeV
 -------|---------
-![EV3way](images/EV3way.png)[EV3way組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/EV3wayET03.pdf) | ![ETrikeV](images/ETrikeV.png)[ETrikeV組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/ETrikeVAlpha2.pdf)
+![EV3way](wiki/images/EV3way.png)[EV3way組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/EV3wayET03.pdf) | ![ETrikeV](wiki/images/ETrikeV.png)[ETrikeV組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/ETrikeVAlpha2.pdf)
 
 
 上記モデルの組立には、以下のキットが必要です：
