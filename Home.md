@@ -11,7 +11,7 @@ ETロボコン　EV3開発環境構築ガイド
 ---------------|----|--------|------------
 TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http://dev.toppers.jp/trac_user/ev3pf/wiki/WhatsEV3RT) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8](monobrick_win_2)　
-leJOS EV3      | Linux | Java   | [Windows7/8](lejosev3_win_eclipse)　[Mac](lejosev3_mac_eclipse)
+leJOS EV3      | Linux | Java   | [Windows7/8](lejosev3_win)　[Mac](lejosev3_mac)
 
 現状で各開発環境について分かっている課題と対処方法については[こちら](problem_and_coping)を参照してください。
 
