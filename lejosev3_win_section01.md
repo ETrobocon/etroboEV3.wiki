@@ -51,11 +51,11 @@ Windowsでmicro SDカードをフォーマットする場合は、エクスプ�
 	以後、micro SD/SDHCを区別なくmicro SDと表記します。
 
 
-<img src="wiki/images/lejosev3_win/FileManager.png" width="500px">
+<img src="images/lejosev3_win/FileManager.png" width="500px">
 
 現れたダイアログのファイルシステムがFAT32になっていることを確認し、開始ボタンを押すことでフォーマットが行われます。  
 
-![img1-3](wiki/images/lejosev3_win/Format.png)
+![img1-3](images/lejosev3_win/Format.png)
 
 ### 注意
 他の機器で使用していたmicro SDを使い回す場合は、内部が特殊なパーティションに設定されている場合があるのでご注意ください。  
