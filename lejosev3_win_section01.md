@@ -29,7 +29,7 @@ leJOS_EV3のツールが32bit版でしか動かないようなので、64bit版�
 ### Eclipse IDE for Java Developers(日本語化済)Pleiadesのダウンロードサイト
 [http://mergedoc.osdn.jp/pleiades_distros4.5.html](http://mergedoc.osdn.jp/pleiades_distros4.5.html)からJava開発用のpleiades-e4.5-java-32bit-jre_20151002.zip(32ビット版)あるいはpleiades-e4.5-java-jre_20151002.zip (64ビット版)をダウンロード。  
 
-![img1-1](wiki/images/pleiades.png)
+![img1-1](images/lejosev3_win/pleiades.png)
 
 ----------------  
 
@@ -51,11 +51,11 @@ Windowsでmicro SDカードをフォーマットする場合は、エクスプ�
 	以後、micro SD/SDHCを区別なくmicro SDと表記します。
 
 
-<img src="wiki/images/FileManager.png" width="500px">
+<img src="wiki/images/lejosev3_win/FileManager.png" width="500px">
 
 現れたダイアログのファイルシステムがFAT32になっていることを確認し、開始ボタンを押すことでフォーマットが行われます。  
 
-![img1-3](wiki/images/Format.png)
+![img1-3](wiki/images/lejosev3_win/Format.png)
 
 ### 注意
 他の機器で使用していたmicro SDを使い回す場合は、内部が特殊なパーティションに設定されている場合があるのでご注意ください。  
