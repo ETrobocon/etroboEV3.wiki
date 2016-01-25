@@ -8,11 +8,11 @@ SD card image.zip はデフォルトで指定されているもので大丈夫�
 
 JREにはOracleからダウンロードした EV3用Javaをそのまま指定します。  
 
-![img3-1](images/EV3_SD_Card_Creator_ejre-7u60-fcs-b19-linux-arm-sflt-headless-07_may_2014.png)
+![img3-1](images/lejosev3_win/EV3_SD_Card_Creator_ejre-7u60-fcs-b19-linux-arm-sflt-headless-07_may_2014.png)
 
 指定が終わったら［Create］ボタンを押してください。必要なファイルがmicro SDカードにコピーされます。以下のメッセージが出たら完了です。
 
-![img3-2](images/message.png)
+![img3-2](images/lejosev3_win/message.png)
 
 以下のようなディレクトリ構成で、ファイルが保存されているはずです。  
 
@@ -82,17 +82,17 @@ EV3用micro SDカードの作成ツールが起動します。
 ### micro SDカードの挿入
 作成したmicro SDカードをPCから取り出して、EV3に挿入します。  
 ※EV3のmicro SDカードスロットは、一度挿入すると非常に取り出し難い形状なので、事前にテープを巻きつけておくなどして抜きやすくしておくことをお勧めします。できれば、テプラ等を使って、インストールした内容を記載したラベルを作り、これを使用するとよいでしょう。  
-![img3-3](images/micro_SD_Card.png)
+![img3-3](images/lejosev3_win/micro_SD_Card.png)
 
 また、このような工夫をしていても、周囲のパーツやケーブル等が邪魔になり、抜き差しが難しい場合があります。安いものでよいので、ピンセットを携行するとよいでしょう。  
-![img3-4](images/pincette.jpg)
+![img3-4](images/lejosev3_win/pincette.jpg)
 
 ### 初回の起動
 EV3の電源を入れるとmicro SDカードからブートします。  
 初回起動時に、micro SDカード内のパーテーションの再構成、ファイル配置、デフォルト環境設定が自動的に行われます。  
 10分ほど経った後にEV3から「ブーピーポ」と鳴ったら起動完了です。EV3のLCDには以下のように表示されています。  
 
-![img3-5](images/EV3_LCD.png)
+![img3-5](images/lejosev3_win/EV3_LCD.png)
 
 	参考
 	9分30秒でインストールが完了し、リブートがかかる。 
