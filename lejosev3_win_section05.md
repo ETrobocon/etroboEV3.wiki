@@ -73,18 +73,18 @@ How to install Microsoft RNDIS driver for Windows 7
 ![img5-15](images/lejosev3_win/EV3_WiFiDongle.jpg)
 
 2. EV3のメニューからWifiメニューを選択して、中央ボタンで決定してください。  
-![img5-16](images/lejosev3_win/img5-14.png)
+![img5-16](images/lejosev3_win/img5-16.png)
 
 3. アクセスポイントが検索されて一覧が表示されるので、利用するアクセスポイントを上下ボタンで選択して、中央ボタンで決定してください。  
-![img5-17](images/lejosev3_win/img5-15.png)
+![img5-17](images/lejosev3_win/img5-17.png)
 
 4. アクセスポイントのパスキー入力画面になります。  
 上下左右ボタンで仮想キーボードの入力する文字を選択し、中央キーで入力していきます。
 仮想キーボードの上に入力したパスキーが表示されます。  
-![img5-18](images/lejosev3_win/img5-16.png)
+![img5-18](images/lejosev3_win/img5-18.png)
 
 5. パスキー入力が終わるとEV3のネットワークが再起動し、以下の画面になります。LCD右上の角にWifiのシンボルが表示され、３行目にWifi接続時のIPアドレスが表示されます。  
-![img5-19](images/lejosev3_win/img5-17.png)
+![img5-19](images/lejosev3_win/img5-19.png)
 
 6. コマンドプロンプトからpingで表示されているIPアドレスにアクセスできるか確認します。  
 ![img5-20](images/lejosev3_win/WiFi_ping.png)
