@@ -1,100 +1,100 @@
-# PC��EV3�̐ڑ�
+# PCとEV3の接続
 
-EV3��PC�ɐڑ�������@�ɂ͈ȉ��R������܂��B  
+EV3をPCに接続する方法には以下３つがあります。  
 
-1. USB�P�[�u��
+1. USBケーブル
 2. Bluetooth PAN
 3. Wifi
 
-## USB�P�[�u���ɂ��ڑ�
+## USBケーブルによる接続
 
-�@EV3�t����USB�P�[�u����EV3��PC��ڑ����܂��BleJOS�ł�PC��EV3�̊Ԃ�RNDIS�ŒʐM���܂����A���߂Đڑ�����ꍇ�̓f�o�C�X�h���C�o�[�������I�ɃC���X�g�[������Ȃ����߁A���̎菇�Ńf�o�C�X�h���C�o�[���C���X�g�[�����܂��B  
+　EV3付属のUSBケーブルでEV3とPCを接続します。leJOSではPCとEV3の間をRNDISで通信しますが、初めて接続する場合はデバイスドライバーが自動的にインストールされないため、次の手順でデバイスドライバーをインストールします。  
 
-1. Windows�̃f�o�C�X�}�l�[�W�����J���Ă��������BEV3���F������Ă��Ȃ��ꍇ�́u�ق��̃f�o�C�X�v=>�uRNDIS/Ethernet Gadget�v������̂ŁA������E�N���b�N���āu�h���C�o�[�\�t�g�E�F�A�̍X�V�v��I�����܂��B  
+1. Windowsのデバイスマネージャを開いてください。EV3が認識されていない場合は「ほかのデバイス」=>「RNDIS/Ethernet Gadget」があるので、これを右クリックして「ドライバーソフトウェアの更新」を選択します。  
 ![img5-1](images/lejosev3_win/DeviceManager.png)
 
-2. �u�R���s���[�^�[���Q�Ƃ��ăh���C�o�[�\�t�g�E�F�A���������܂��v��I�т܂��B  
+2. 「コンピューターを参照してドライバーソフトウェアを検索します」を選びます。  
 ![img5-2](images/lejosev3_win/RNDIS_EthernetGadget.png)
 
-3. �u�R���s���[�^�[��̃f�o�C�X�h���C�o�[�̈ꗗ����I�����܂��v��I�т܂��B  
+3. 「コンピューター上のデバイスドライバーの一覧から選択します」を選びます。  
 ![img5-3](images/lejosev3_win/DriverSoftware.png)
 
-4. �f�o�C�X�̎�ނƂ��āu�l�b�g���[�N�A�_�v�^�[�v��I�����ām���ցn�{�^���������܂��B
+4. デバイスの種類として「ネットワークアダプター」を選択して［次へ］ボタンを押します。
 ![img5-4](images/lejosev3_win/NetworkAdapter.png)
 
-5. ��������́A�g�p���Ă�����̈Ⴂ�ɂ��g�ݍ��ރh���C�o���قȂ��Ă��܂��B  
-�܂��A���L�̕\�� *USB RNDIS Adapter* �̃h���C�o��g�ݍ���ł݂āA�����A���܂��g�ݍ��߂Ȃ������ꍇ�́A���̃h���C�o�̑g�ݍ��݂����݂Ă��������B  
-�����ł́A *USB RNDIS Adapter* �̃h���C�o�̃C���X�g�[�����@��������܂��B  
+5. ここからは、使用している環境の違いにより組み込むドライバが異なってきます。  
+まず、下記の表の *USB RNDIS Adapter* のドライバを組み込んでみて、もし、うまく組み込めなかった場合は、他のドライバの組み込みを試みてください。  
+ここでは、 *USB RNDIS Adapter* のドライバのインストール方法を解説します。  
 
-|������               |�l�b�g���[�N�A�_�v�^�[                   |
+|製造元               |ネットワークアダプター                   |
 |:--------------------|:----------------------------------------|
 |Microsoft            |USB RNDIS Adapter                        |
 |Microsoft Corporation|Remote RNDIS Compatible Device           |
 |Microsoft Corporation|Remote NDIS based Internet Sharing Device|
 
-USB RNDIS Adapter�h���C�o�̃C���X�g�[��  
-�������ŁuMicrosoft�v��I�сA�l�b�g���[�N�A�_�v�^�[����uUSB RNDIS Adapter�v��I��Łm���ցn�������܂��B�h���C�o�[�X�V�x�����o�Ă��A���܂킸�m�͂��n�������Đi�߂܂��B  
+USB RNDIS Adapterドライバのインストール  
+製造元で「Microsoft」を選び、ネットワークアダプターから「USB RNDIS Adapter」を選んで［次へ］を押します。ドライバー更新警告が出ても、かまわず［はい］を押して進めます。  
 ![img5-5](images/lejosev3_win/Select_USB_RNDIS_Adapter.png)
-6. �ȉ��̉�ʂ��o����C���X�g�[���I���̂ȂŁm����n�{�^���������Ă��������B
+6. 以下の画面が出たらインストール終了のなで［閉じる］ボタンを押してください。
 <!-- ![InstallFinish.png](./images/section05/InstallFinish.png "InstallFinish.png")  -->
 ![img5-6](images/lejosev3_win/InstallFinish_Remote_NDIS_Compatible_Device.png)
-7. EV3��LCD�̂Q�s�ڂɕ\������Ă���̂��A�N�Z�X�̂��߂�IP�A�h���X�ɂȂ�܂��B  
+7. EV3のLCDの２行目に表示されているのがアクセスのためのIPアドレスになります。  
 ![img5-7](images/lejosev3_win/LCD_IP_adress.png)
-�p�\�R���̃R�}���h�v�����v�g���� ping �ŕ\������Ă���IP�A�h���X�ɃA�N�Z�X�ł��邩�m�F���܂��B 
+パソコンのコマンドプロンプトから ping で表示されているIPアドレスにアクセスできるか確認します。 
 ![img5-8](images/lejosev3_win/ping_10_0_1_1_command.png)
 
-�ȉ��̏����Q�l�ɂ��Ă��������B  
+以下の情報を参考にしてください。  
 How to install Microsoft RNDIS driver for Windows 7  
 <http://developer.toradex.com/knowledge-base/how-to-install-microsoft-rndis-driver-for-windows-7>
 
-## Bluetooth PAN�ɂ��ڑ�  
+## Bluetooth PANによる接続  
 
-1. EV3��leJOS���N��������Ԃ�Bluetooth���g����PC�̃^�X�N�o�[�ɂ���Blurtooth�A�C�R����I�����āuBluetooth�f�o�C�X�̒ǉ��v��I��ł��������B  
+1. EV3のleJOSを起動した状態でBluetoothが使えるPCのタスクバーにあるBlurtoothアイコンを選択して「Bluetoothデバイスの追加」を選んでください。  
 ![img5-9](images/lejosev3_win/Add_Bluetooth_Device.png)
 
-2. EV3�̃f�o�C�X������������ĕ\�������̂ŁA�m�y�A�����O�n�{�^���������Ă��������B�r���p�X�L�[�̊m�F������܂����A���̂܂܁m�͂��n�������Đi��ł��������B  
+2. EV3のデバイス名が検索されて表示されるので、［ペアリング］ボタンを押してください。途中パスキーの確認がありますが、そのまま［はい］を押して進んでください。  
 ![img5-10](images/lejosev3_win/Bluetooth_Pairing.png)
 
-3. �y�A�����O���I�������A�Ăу^�X�N�o�[��Bluetooth�A�C�R�����N���b�N���A�u�p�[�\�i���G���A�l�b�g���[�N�ւ̎Q���v��I��ł��������B  
+3. ペアリングが終わったら、再びタスクバーのBluetoothアイコンをクリックし、「パーソナルエリアネットワークへの参加」を選んでください。  
 ![img5-11](images/lejosev3_win/Personal_area_network.png)
 
-4. EV3�̃f�o�C�X��I�����āu�ڑ����@�v����u�A�N�Z�X�|�C���g�v��I�Ԃ��ƂŁABluetooth PAN�̐ڑ����������܂��B  
+4. EV3のデバイスを選択して「接続方法」から「アクセスポイント」を選ぶことで、Bluetooth PANの接続が完了します。  
 ![img5-12](images/lejosev3_win/Access_point.png)
 
-5. EV3��LCD�̂Q�s�ڂɕ\������Ă���̂��A�N�Z�X�̂��߂�IP�A�h���X�ɂȂ�܂��B  
+5. EV3のLCDの２行目に表示されているのがアクセスのためのIPアドレスになります。  
 ![img5-13](images/lejosev3_win/Bluetooth_PAN_IPaddress.png)
 
-6. �R�}���h�v�����v�g����ping�ŕ\������Ă���IP�A�h���X�ɃA�N�Z�X�ł��邩�m�F���܂��B  
+6. コマンドプロンプトからpingで表示されているIPアドレスにアクセスできるか確認します。  
 ![img5-14](images/lejosev3_win/Bluetooth_PAN_ping.png)
 
-## Wifi�ɂ��ڑ�  
+## Wifiによる接続  
 
-1. EV3��Wifi�h���O����t����leJOS���N�����Ă��������B  
+1. EV3にWifiドングルを付けてleJOSを起動してください。  
 ![img5-15](images/lejosev3_win/EV3_WiFiDongle.jpg)
 
-2. EV3�̃��j���[����Wifi���j���[��I�����āA�����{�^���Ō��肵�Ă��������B  
+2. EV3のメニューからWifiメニューを選択して、中央ボタンで決定してください。  
 ![img5-16](images/lejosev3_win/img5-16.png)
 
-3. �A�N�Z�X�|�C���g����������Ĉꗗ���\�������̂ŁA���p����A�N�Z�X�|�C���g���㉺�{�^���őI�����āA�����{�^���Ō��肵�Ă��������B  
+3. アクセスポイントが検索されて一覧が表示されるので、利用するアクセスポイントを上下ボタンで選択して、中央ボタンで決定してください。  
 ![img5-17](images/lejosev3_win/img5-17.png)
 
-4. �A�N�Z�X�|�C���g�̃p�X�L�[���͉�ʂɂȂ�܂��B  
-�㉺���E�{�^���ŉ��z�L�[�{�[�h�̓��͂��镶����I�����A�����L�[�œ��͂��Ă����܂��B
-���z�L�[�{�[�h�̏�ɓ��͂����p�X�L�[���\������܂��B  
+4. アクセスポイントのパスキー入力画面になります。  
+上下左右ボタンで仮想キーボードの入力する文字を選択し、中央キーで入力していきます。
+仮想キーボードの上に入力したパスキーが表示されます。  
 ![img5-18](images/lejosev3_win/img5-18.png)
 
-5. �p�X�L�[���͂��I����EV3�̃l�b�g���[�N���ċN�����A�ȉ��̉�ʂɂȂ�܂��BLCD�E��̊p��Wifi�̃V���{�����\������A�R�s�ڂ�Wifi�ڑ�����IP�A�h���X���\������܂��B  
+5. パスキー入力が終わるとEV3のネットワークが再起動し、以下の画面になります。LCD右上の角にWifiのシンボルが表示され、３行目にWifi接続時のIPアドレスが表示されます。  
 ![img5-19](images/lejosev3_win/img5-19.png)
 
-6. �R�}���h�v�����v�g����ping�ŕ\������Ă���IP�A�h���X�ɃA�N�Z�X�ł��邩�m�F���܂��B  
+6. コマンドプロンプトからpingで表示されているIPアドレスにアクセスできるか確認します。  
 ![img5-20](images/lejosev3_win/WiFi_ping.png)
-EV3�̃��j���[��ʂŁAIP�A�h���X:10.0.1.1�ƋL�ڂ��ꂽ�s�̉����ɁA���蓖�Ă�ꂽIP�A�h���X(�����ł� 192.168.0.14)���L�ڂ���Ă��܂��̂ŁA����IP�A�h���X�� EV3�ɐڑ��ł���悤�ɂȂ�܂��B  
-EV3�ɐڑ��ł���悤�ɂȂ��Ă��邩�ǂ������m�F���邽�߂ɁATELNET�Ń��O�C�������Ċm�F���Ă��������B  
+EV3のメニュー画面で、IPアドレス:10.0.1.1と記載された行の下側に、割り当てられたIPアドレス(ここでは 192.168.0.14)が記載されていますので、このIPアドレスで EV3に接続できるようになります。  
+EV3に接続できるようになっているかどうかを確認するために、TELNETでログインをして確認してください。  
 
 		\> telnet 192.168.0.14
-		Trying 192.168.0.14�c
+		Trying 192.168.0.14…
 		Connected to 192.168.0.14.
-		Escape character is �e^]�f.
+		Escape character is ‘^]’.
 		
 		_____ _ _ ___
 		 | _ |_ _ _| |___| | __|
@@ -106,10 +106,10 @@ EV3�ɐڑ��ł���悤�ɂȂ��Ă��邩�ǂ������m�F���邽�߂ɁATELNET�Ń��O�C�������Ċ
 		login: root
 		root@EV3:~#
 
-����ɁAWiFi�̐ݒ肪�ł��Ă���ꍇ�A��L�̂悤�ȃ��O�C���E�v�����v�g���\������܂��B  
-������ login:����root���A�p�X���[�h�͖����́i�m���p�X���[�h�j�ŃG���^�[�E�L�[�������Ă��������B  
+正常に、WiFiの設定ができている場合、上記のようなログイン・プロンプトが表示されます。  
+ここで login:名にrootを、パスワードは未入力（ノンパスワード）でエンター・キーを押してください。  
 
-�����EV3�Ƀ��O�C�����ł���悤�ɂȂ�܂��B  
+するとEV3にログインができるようになります。  
 
 
-[���ڎ��ɖ߂�](lejosev3_win) �@�@[���ց�](lejosev3_win_section06)
+[↑目次に戻る](lejosev3_win) 　　[次へ→](lejosev3_win_section06)
