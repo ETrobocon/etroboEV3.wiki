@@ -8,4 +8,4 @@ http://www.amazon.co.jp/dp/0986832294/
 
 ![imgR-1](images/lejosev3_mac/src=imgR-1.png)
 
-[↑目次に戻る](lejosev3_mac_eclipse) 
+[↑目次に戻る](lejosev3_mac)
