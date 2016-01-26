@@ -26,7 +26,7 @@ LEGO社のMINDSTORMS EV3の制御プログラムを、Windows上の統合開発�
     * Eclipse本体のインストール
     * leJOS EV3プラグインのインストール
     * leJOS EV3プラグインの設定
-7. [開発・実行](lejosev3_win_eclipse_section07)
+7. [開発・実行](lejosev3_win_section07)
     * プロジェクトの新規作成
     * 新規ソースファイル追加
     * 実行ファイルEV3への転送、実行
