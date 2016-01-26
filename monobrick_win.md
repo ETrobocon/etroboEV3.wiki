@@ -21,7 +21,7 @@ LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick E
 ④	セットアップ内容選択画面が表示されるので、通常はデフォルトのまま、「Next」をクリックする。
 
 <img src="images/monobrick_win/04.png" width="500px">
- 
+
 ⑤	インストール開始確認画面が表示されるので、「Install」をクリックする。 
 
 <img src="images/monobrick_win/05.png" width="500px">
@@ -38,31 +38,31 @@ LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick E
 ①	http://sourceforge.net/projects/win32diskimager/ より、Win32 Disk Imagerのインストールファイルをダウンロードする。
 
 <img src="images/monobrick_win/21.png" width="500px">
- 
+
 ②	ダウンロードしたインストールファイルを実行する。開始画面が表示されるので、「Next」をクリックする。
 
 <img src="images/monobrick_win/22.png" width="500px">
- 
+
 ③	ライセンス確認画面が表示されるので、ライセンス内容を確認し、「I accept・・・」にチェックし、「Next」をクリックする。
 
 <img src="images/monobrick_win/23.png" width="500px">
- 
+
 ④	インストールフォルダ設定画面が表示されるので、通常はデフォルトのまま、「Next」をクリックする。
 
 <img src="images/monobrick_win/24.png" width="500px">
- 
+
 ⑤	スタートメニュー設定画面が表示されるので、通常はデフォルトのまま、「Next」をクリックする。
 
 <img src="images/monobrick_win/25.png" width="500px">
- 
+
 ⑥	デスクトップにアイコンを作成する場合は、「Create・・・」にチェックし、「Next」をクリックする。
 
 <img src="images/monobrick_win/26.png" width="500px">
- 
+
 ⑦	インストール開始確認画面が表示されるので、「Install」をクリックする。
 
 <img src="images/monobrick_win/27.png" width="500px">
- 
+
 ⑧	インストール完了画面が表示されるので、「Finish」をクリックして終了する。
 
 <img src="images/monobrick_win/28.png" width="500px">
@@ -80,28 +80,23 @@ Microsoftのダウンロードセンター http://www.microsoft.com/ja-JP/downlo
 
 <img src="images/monobrick_win/vs2013-2.png" width="500px">
 
-
 ③	ダウンロードした「vcredist_x86.exe」を実行する。
 「ライセンス条項…」を選択して「インストール」をクリックする。
 
 <img src="images/monobrick_win/vs2013-3.png" width="500px">
- 
 
 ④	セットアップが完了したら「閉じる」をクリックする。
 
 <img src="images/monobrick_win/vs2013-4.png" width="500px">
- 
 
 ⑤	Mono for Windowsサイト http://www.mono-project.com/download/#download-win に戻り、「Download Mono」をクリックする。
 
 <img src="images/monobrick_win/mono-1.png" width="500px">
- 
 
 ⑥	ダウンロードした「mono-3.12.1-gtksharp-2.12.26-win32-0.msi」を実行する。
 「I agree…」を選択して、「Install」をクリックする。
 
 <img src="images/monobrick_win/mono-2.png" width="500px">
- 
 
 ⑦	インストールが完了したら「Finish」をクリックして閉じる。
 
@@ -115,7 +110,6 @@ Microsoftのダウンロードセンター http://www.microsoft.com/ja-JP/downlo
 MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスする。但し書きにあるとおり、.NET Framework 4.5とGTK# for .NET 2.12.25が必要なので、先にインストールする。
 
 <img src="images/monobrick_win/xamarin-1.png" width="500px">
- 
 
 ①	まずは　.NET Framework 4.5をインストールする。
 Microsoftダウンロードセンター http://www.microsoft.com/ja-JP/download/details.aspx?id=42643 へアクセスし、「ダウンロード」をクリックする。
@@ -124,18 +118,16 @@ Microsoftダウンロードセンター http://www.microsoft.com/ja-JP/download/
 ②	「同意する」を選択し、「インストール」をクリックする。
 
 <img src="images/monobrick_win/xamarin-2.png" width="500px">
- 
 
 ③	インストール完了まで時間が掛かります。「完了」をクリックして閉じます。
+
 <img src="images/monobrick_win/xamarin-3.png" width="500px">
- 
 
 ④	次に•GTK# for .NET 2.12.25:をインストールする。
 MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし、•GTK# for .NET 2.12.25:の「Download」をクリックする。
 ダウンロードした「gtk-sharp-2.12.25.msi」を実行し、「Next」をクリックする。
 
 <img src="images/monobrick_win/gtk-1.png" width="500px">
- 
 
 ⑤	何も変更せずに、「Next」をクリックする。
 
@@ -145,22 +137,18 @@ MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし�
 
 <img src="images/monobrick_win/gtk-3.png" width="500px">
 
-
 ⑦	インストールが完了した「Finish」をクリックして閉じます。
 
 <img src="images/monobrick_win/gtk-4.png" width="500px">
- 
 
 ⑧	MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし、「Download Xamarin Studio」をクリックする。
 
 <img src="images/monobrick_win/xamarin-2-1.png" width="500px">
- 
 
 ⑨	ダウンロードした「XamarinStudio-5.7.0.660-0.msi」を実行する。
 「Next」をクリックする。
 
 <img src="images/monobrick_win/xamarin-2-2.png" width="500px">
- 
 
 ⑩	何も変更せずに「Next」をクリックする。
 
@@ -177,7 +165,6 @@ MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし�
 ⑬	Xamarin Studioの初回起動時に以下の画面が表示されることがあります。問題ないので「Close」をクリックして閉じます。
 
 <img src="images/monobrick_win/xamarin-2-6.png" width="500px">
- 
 
 ⑭	初回起動時に以下の画面が表示されることがあります。今すぐにアップデートする必要はないので「Close」をクリックして閉じます。
 
@@ -189,12 +176,10 @@ MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし�
 以下の画面が表示されるので、左側から「.NETランタイム」をクリックし、右側の「Add」をクリックする。
 
 <img src="images/monobrick_win/mono-rt-1.png" width="500px">
- 
 
 ②	Monoのインストールフォルダ「C:\Program Files (x86)\Mono」を選択して「フォルダーの選択」をクリックする。
 
 <img src="images/monobrick_win/mono-rt-2.png" width="500px">
- 
 
 ③	「Mono 3.12.1」を選択状態にし、「デフォルトにする」をクリックすると、「Mono 3.12.1」が太字になる。
 「OK」をクリックして閉じる。
@@ -217,7 +202,7 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 ②	Xamarin Studioを起動する。Xamarin Studioの画面で「ツール」→「アドインマネージャ」をクリックする。
 
 <img src="images/monobrick_win/62.png" width="500px">
- 
+
 ③	Add-in Managerの画面で、「Install from file…」をクリックする。
 
 <img src="images/monobrick_win/63.png" width="500px">
@@ -225,7 +210,7 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 ④	Install Add-in Package画面で、①でダウンロードしたファイルを選択し、「Open」をクリックする。
 
 <img src="images/monobrick_win/64.png" width="500px">
- 
+
 ⑤	インストール実行の確認画面が表示されるので、「インストール」をクリックする。
 
 <img src="images/monobrick_win/65.png" width="500px">
@@ -233,7 +218,6 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 ⑥	インストール終了後、Add-in Manager画面で、Mindstorms→MonoBrickAddinが追加されていることを確認し、「Close」をクリックして終了する。
 
 <img src="images/monobrick_win/66.png" width="500px">
- 
 
 ⑦	Xamarin Studioをいったん終了し、再起動する。
 
@@ -246,13 +230,15 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 ①	Xamarin Studioで、「ツール」→「Options」を選択する。
 
 <img src="images/monobrick_win/71.png" width="500px">
- 
+
 ②	オプション画面で、「その他」→「MonoBrick」を選択する。
 
 <img src="images/monobrick_win/72.png" width="500px">
- 
+
 ③	IP Addressフィールドに、以下を設定する。設定後、「OK」をクリックして終了する。
+
 ・USBケーブル接続の場合　　10.0.1.1
+
 ・WiFi接続の場合　　　　　　EV3 BrickのWiFi IPアドレス
 
 <img src="images/monobrick_win/73.png" width="500px">
@@ -276,7 +262,7 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 __注意__：時間帯によっては、MonoBrick のサイトからのダウンロードに失敗することが多いため、同じイメージファイルを、[こちら](https://onedrive.live.com/?cid=9b0092f93292e653&id=9B0092F93292E653%21235)に置いています。ダウンロードできない場合は、ご利用下さい。
 
 <img src="images/monobrick_win/91.png" width="500px">
- 
+
 ②	エクスプローラで、イメージファイルを格納したフォルダを開く。
 イメージファイルを選択して、マウス右クリックし、7-Zipツールメニューで展開する（例：Extract here）。
 
@@ -285,7 +271,7 @@ __注意__：時間帯によっては、MonoBrick のサイトからのダウン
 <img src="images/monobrick_win/92-2.png" width="500px">
 
 <img src="images/monobrick_win/92-3.png" width="500px">
- 
+
 ③	展開時に「ファイルが壊れています」などのエラーメッセージが表示された場合は、ダウンロードが失敗している。①に戻り、再度ダウンロードを行う。
 
 
@@ -297,18 +283,16 @@ __注意__：時間帯によっては、MonoBrick のサイトからのダウン
 ②	Win32 Disk Imagerを管理者として実行する（Win32 Disk Imagerのアイコンを右クリックし、メニューの「管理者として実行」を選択する）。
 
 <img src="images/monobrick_win/10-2.png" width="500px">
- 
+
 ③	Image Fileの右のアイコンをクリックし、表れた画面で、9.で展開したイメージファイルを選択する。また、DeviceでSDカードのドライブを選択する。その後、「Write」をクリックする。
 
 <img src="images/monobrick_win/10-3.png" width="500px">
- 
- 
+
 ④	実行確認画面が表示されるので、「Yes」をクリックする。
 
 <img src="images/monobrick_win/10-4.png" width="500px">
 
 <img src="images/monobrick_win/10-4-2.png" width="500px">
- 
  
 ⑤	書き込み終了したら、「OK」をクリックする。Win32 Disk Imagerは「Exit」をクリックして終了する。
 
@@ -338,16 +322,14 @@ __注意__：時間帯によっては、MonoBrick のサイトからのダウン
 「ほかのデバイス」の「RNDIS/Ethernet Gadget」を右クリックし、「ドライバーソフトウェアの更新」を選択する。
 
 <img src="images/monobrick_win/12-2.png" width="500px">
- 
+
 ③	「コンピューターを参照してドライバーソフトウェアを検索します」をクリックする。
 
 <img src="images/monobrick_win/12-3.png" width="500px">
- 
  
 ④	「コンピューター上のデバイスドライバーの一覧から選択します」をクリックする。
 
 <img src="images/monobrick_win/12-4.png" width="500px">
- 
 
 ⑤	デバイスドライバーの一覧が表示されるので、「ネットワークアダプター」を選択し、「次へ」をクリックする。
 
@@ -355,24 +337,20 @@ __注意__：時間帯によっては、MonoBrick のサイトからのダウン
 
 <img src="images/monobrick_win/12-5-2.png" width="500px">
 
-
 ⑥	★ここではWindows7とWindows8で手順が異なる★
 Windows7の場合、製造元は「Microsoft Corporation」、ネットワークアダプターは「Remote NDIS based Internet Sharing Devie」を選択し、「次へ」をクリックする。
 
 <img src="images/monobrick_win/12-6.png" width="500px">
- 
 
 Windows8の場合、製造元は「Microsoft」、ネットワークアダプターは「Remote NDIS based Internet Sharing Device」を選択し、「次へ」をクリックする。
 
 <img src="images/monobrick_win/12-6-2.png" width="500px">
-
 
 ⑦	ドライバーの更新警告画面で「はい」をクリックする。
 
 <img src="images/monobrick_win/12-7.png" width="500px">
 
 <img src="images/monobrick_win/12-7-2.png" width="500px">
-
  
 ⑧	インストール終了の画面が出たら、「閉じる」をクリックする。
 
@@ -397,46 +375,41 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ②	PCで、「Bluetoothデバイスの追加」を実行する。
 
 <img src="images/monobrick_win/13-2.png" width="500px">
- 
+
 ③	Bluetoothデバイスの管理画面で、EV3が表示されたらクリックする。
 
 <img src="images/monobrick_win/13-3.png" width="500px">
- 
  
 ④	「ペアリング」をクリックする。
 
 <img src="images/monobrick_win/13-4.png" width="500px">
- 
+
 ⑤	パスコード確認画面が出たら、「はい(Y)」をクリックする。
 
 <img src="images/monobrick_win/13-5.png" width="500px">
- 
+
 ⑥	Bluetoothデバイスの管理画面で、EV3が「接続済み」となったことを確認する。
 
 <img src="images/monobrick_win/13-6.png" width="500px">
- 
  
 ⑦	ネットワークと共有センターを開く。「アダプターの設定の変更」をクリックする。
 
 <img src="images/monobrick_win/13-7.png" width="500px">
- 
+
 ⑧	ネットワーク接続画面で、Bluetoothネットワーク接続が表示され、その下に赤い×が表示されていることを確認する。
 「Bluetoothネットワークデバイスの表示」をクリックする。
 
 <img src="images/monobrick_win/13-8.png" width="500px">
- 
+
 ⑨	「接続方法」→「アクセスポイント」をクリックする。
 
 <img src="images/monobrick_win/13-9.png" width="500px">
- 
  
 ⑩	「Bluetoothネットワーク接続：接続に成功しました」のメッセージが表示され、ネットワーク接続画面で、「Bluetoothネットワーク接続」の下の赤い×が消えていることを確認する。
 
 <img src="images/monobrick_win/13-10.png" width="500px">
 
 <img src="images/monobrick_win/13-10-2.png" width="500px">
- 
- 
  
 ⑪	コマンドプロンプトを起動し、
    > ping 10.0.1.1
@@ -451,26 +424,22 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ①	Xamarin Studioを起動する。起動後、「ファイル」→「新規」→「ソリューション」を選択する。
 
 <img src="images/monobrick_win/14-1.png" width="500px">
- 
+
 ②	「MonoBrick Project」を選択する。名前に「MyFirstMonoBrickProject」と入力し、「OK」をクリックする。
 
 <img src="images/monobrick_win/14-2.png" width="500px">
- 
- 
+
 ③	Main.csで、以下の通り、HelloWorldプログラムのソースコードを入力する。
 
 <img src="images/monobrick_win/14-3.png" width="500px">
- 
  
 ④	「プロジェクト」→「有効なランタイム」→「Mono *.*.*」を選択する。(*はバージョン)
 
 <img src="images/monobrick_win/14-4.png" width="500px">
 
- 
 ⑤	「実行」→「アプリケーションを選択して開く」→「Mono Soft Debugger for MonoBrick」を選択して、HelloWorldプログラムをアップロード・実行する。
 
 <img src="images/monobrick_win/14-5.png" width="500px">
- 
  
 ⑥	EV3 BrickのLCDに「Hello World」と表示されることを確認する。確認後、BrickのEscapeボタン（左上のボタン）を押すと、HelloWorldプログラムが終了する
 （LCDの表示は変わらない）。
@@ -478,7 +447,6 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ⑦	Xamarin Studioのアプリケーション出力エリアに「Finished!」と表示されていることを確認する。
 
 <img src="images/monobrick_win/14-7.png" width="500px">
- 
 
 注）
 MonoBrickでは、プログラムをアップロード・実行すると、firmwareアプリケーションが終了する。これは、2つのプログラムから同時にBrickのHW（LCDやボタンなど）にアクセスすることを防ぐためである。このため、アップロード・実行したプログラムが終了しても、firmwareメニューには戻らない。プログラムをアップロード・実行した後、firmwareメニューを使用する場合は、EV3 Brickをリセットする必要がある。
@@ -486,7 +454,7 @@ EV3 Brickをリセットするには、Brickの「戻る」ボタン・「中央
 　※インテリジェントブロックEV3をリセットする
 　　http://www.afrel.co.jp/archives/99#reset
 以上
- 
+
 ## 14. 参考 ##
 i.	MonoBrick EV3 Firmwareのサイト
 http://www.monobrick.dk/software/ev3firmware/
