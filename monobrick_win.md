@@ -257,9 +257,13 @@ http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add
 
 ①	http://www.monobrick.dk/guides/firmware-guides/monobrickfirmwaresdcardwindows/ にアクセスする。
 画面右側の「Download Image」の下の
+
 　「512MB MonoBrick Firmware Image」
+
 　「2GB MonoBrick Firmware Image」
+
 　「4GB MonoBrick Firmware Image」
+
 のどれかをクリックする。適当なフォルダにイメージファイルをダウンロードする。（または、 [ftp://soborg.net/Release/Images/](ftp://soborg.net/Release/Images/) からダウンロードして下さい。こちらの方が、より安定してダウンロードでき、置かれているイメージファイルも最新のようです。2015/02/11 時点では、2015/01/04 版のイメージファイルが置かれています。）
 
 ※512MB、2GB、4GBの3つのFirmware imageファイルがあるが、機能としては、どれも同じである。違いは、SDカード上に作成する作業領域の容量である。
@@ -462,8 +466,11 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 注）
 MonoBrickでは、プログラムをアップロード・実行すると、firmwareアプリケーションが終了する。これは、2つのプログラムから同時にBrickのHW（LCDやボタンなど）にアクセスすることを防ぐためである。このため、アップロード・実行したプログラムが終了しても、firmwareメニューには戻らない。プログラムをアップロード・実行した後、firmwareメニューを使用する場合は、EV3 Brickをリセットする必要がある。
 EV3 Brickをリセットするには、Brickの「戻る」ボタン・「中央」ボタン・「左」]ボタンを同時に押し続ける。以下のサイトを参照のこと。
+
 　※インテリジェントブロックEV3をリセットする
+
 　　http://www.afrel.co.jp/archives/99#reset
+
 以上
 
 ## 14. 参考 ##
