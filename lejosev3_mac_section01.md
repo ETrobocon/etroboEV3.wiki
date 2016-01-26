@@ -14,7 +14,9 @@ Oracleのダウンロードサイト http://www.oracle.com/technetwork/java/embe
 
 ### Java SE Development Kit 8
 
-Oracleのダウンロードサイト http://www.oracle.com/technetwork/java/javase/downloads/index.html から「jdk-8u66-macosx-x64.dmg」をダウンロード。
+Oracleのダウンロードサイト http://www.oracle.com/technetwork/java/javase/downloads/index.html から「jdk-8u71-macosx-x64.dmg」をダウンロード。
+
+なお、jdkは、最低でも、四半期毎に更新されていきます。セキュリティ等の問題があるので、できるだけ最新バージョンのjdkをインストールすることをお薦めします。もし、不具合が発生した場合は、古いバージョンへのダウングレード等を試してみてください。  
 
 ### Eclipse IDE for Java Developers
 

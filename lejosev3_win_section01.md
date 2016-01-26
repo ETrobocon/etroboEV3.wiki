@@ -15,8 +15,8 @@
 <http://www.oracle.com/technetwork/java/javase/downloads/index.html>  
 上記サイトからお使いのOSの環境に合わせて、以下のファイルをダウンロードしてください。  
 
-* jdk-8u66-windows-i586.exe (32ビット版jdk)  
-* jdk-8u66-windows-x64.exe (64ビット版jdk)  
+* jdk-8u71-windows-i586.exe (32ビット版jdk)  
+* jdk-8u71-windows-x64.exe (64ビット版jdk)  
 
 なお、jdkは、最低でも、四半期毎に更新されていきます。セキュリティ等の問題があるので、できるだけ最新バージョンのjdkをインストールすることをお薦めします。  
 もし、不具合が発生した場合は、古いバージョンへのダウングレード等を試してみてください。  
