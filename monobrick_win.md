@@ -1,11 +1,12 @@
 # MonoBrick EV3開発環境構築ガイド(Windows7/8版) #
 2015/04/01
 
-[TOC]
+_[[toc]]_
 
 LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick EV3開発環境があります。本書は、**Windows7/8**におけるMonoBrick EV3開発環境の構築方法を説明します。元の解説は http://www.monobrick.dk/software/ev3firmware/ ですので、こちらも参考にしてください。
 
 ## 1.	7-Zipツールのインストール ##
+
 ①	http://www.7-zip.org/ より、7-zipツールのインストールファイルをダウンロードする。
 
 <img src="images/monobrick_win/01.png" width="500px">
@@ -13,7 +14,7 @@ LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick E
 ②	ダウンロードしたファイルを実行する。開始画面が表示されるので、「Next」をクリックする。
 
 <img src="images/monobrick_win/02.png" width="500px">
- 
+
 ③	ライセンス確認画面が表示されるので、「I accept・・・」にチェックし、「Next」をクリックする。
 
 <img src="images/monobrick_win/03.png" width="500px">
@@ -192,11 +193,13 @@ MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし�
 ①	Xamarin StudioのMonoBrick firmware Add-inをダウンロードする。
 http://www.monobrick.dk/guides/firmware-guides/installing-the-xamarin-studio-add-in-for-use-with-monobrick-firmware/ にアクセスし、画面右側の「Xamarin Add-in」をクリックする。
 適当なフォルダに以下のファイルをダウンロードする。
+
 　　MonoBrickAddin.mpack
 
 <img src="images/monobrick_win/61.png" width="500px">
  
 ※直接アクセスする場合のアドレスは、以下の通り。
+
 　http://www.monobrick.dk/?wpdmact=process&did=NDcuaG90bGluaw==
 
 ②	Xamarin Studioを起動する。Xamarin Studioの画面で「ツール」→「アドインマネージャ」をクリックする。
@@ -326,7 +329,7 @@ __注意__：時間帯によっては、MonoBrick のサイトからのダウン
 ③	「コンピューターを参照してドライバーソフトウェアを検索します」をクリックする。
 
 <img src="images/monobrick_win/12-3.png" width="500px">
- 
+
 ④	「コンピューター上のデバイスドライバーの一覧から選択します」をクリックする。
 
 <img src="images/monobrick_win/12-4.png" width="500px">
@@ -351,7 +354,7 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 <img src="images/monobrick_win/12-7.png" width="500px">
 
 <img src="images/monobrick_win/12-7-2.png" width="500px">
- 
+
 ⑧	インストール終了の画面が出たら、「閉じる」をクリックする。
 
 <img src="images/monobrick_win/12-8.png" width="500px">
@@ -361,9 +364,12 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 <img src="images/monobrick_win/12-9.png" width="500px">
 
 ⑩	コマンドプロンプトを起動し、
-   > ping 10.0.1.1
+
+> ping 10.0.1.1
+
 を実行する。EV3 Brickと正常に通信できていることを確認し、コマンドプロンプトを終了する。
-   > exit
+
+> exit
 
 <img src="images/monobrick_win/12-10.png" width="500px">
 
@@ -379,7 +385,7 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ③	Bluetoothデバイスの管理画面で、EV3が表示されたらクリックする。
 
 <img src="images/monobrick_win/13-3.png" width="500px">
- 
+
 ④	「ペアリング」をクリックする。
 
 <img src="images/monobrick_win/13-4.png" width="500px">
@@ -391,7 +397,7 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ⑥	Bluetoothデバイスの管理画面で、EV3が「接続済み」となったことを確認する。
 
 <img src="images/monobrick_win/13-6.png" width="500px">
- 
+
 ⑦	ネットワークと共有センターを開く。「アダプターの設定の変更」をクリックする。
 
 <img src="images/monobrick_win/13-7.png" width="500px">
@@ -404,17 +410,20 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ⑨	「接続方法」→「アクセスポイント」をクリックする。
 
 <img src="images/monobrick_win/13-9.png" width="500px">
- 
+
 ⑩	「Bluetoothネットワーク接続：接続に成功しました」のメッセージが表示され、ネットワーク接続画面で、「Bluetoothネットワーク接続」の下の赤い×が消えていることを確認する。
 
 <img src="images/monobrick_win/13-10.png" width="500px">
 
 <img src="images/monobrick_win/13-10-2.png" width="500px">
- 
+
 ⑪	コマンドプロンプトを起動し、
-   > ping 10.0.1.1
+
+> ping 10.0.1.1
+
 を実行する。EV3 Brickと正常に通信できていることを確認し、コマンドプロンプトを終了する。
-   > exit
+
+> exit
 
 <img src="images/monobrick_win/13-11.png" width="500px">
 
@@ -432,7 +441,7 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ③	Main.csで、以下の通り、HelloWorldプログラムのソースコードを入力する。
 
 <img src="images/monobrick_win/14-3.png" width="500px">
- 
+
 ④	「プロジェクト」→「有効なランタイム」→「Mono *.*.*」を選択する。(*はバージョン)
 
 <img src="images/monobrick_win/14-4.png" width="500px">
@@ -440,7 +449,7 @@ Windows8の場合、製造元は「Microsoft」、ネットワークアダプタ
 ⑤	「実行」→「アプリケーションを選択して開く」→「Mono Soft Debugger for MonoBrick」を選択して、HelloWorldプログラムをアップロード・実行する。
 
 <img src="images/monobrick_win/14-5.png" width="500px">
- 
+
 ⑥	EV3 BrickのLCDに「Hello World」と表示されることを確認する。確認後、BrickのEscapeボタン（左上のボタン）を押すと、HelloWorldプログラムが終了する
 （LCDの表示は変わらない）。
 
