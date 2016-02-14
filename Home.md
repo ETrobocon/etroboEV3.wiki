@@ -3,11 +3,11 @@ ETロボコン　EV3開発環境構築ガイド
 
 利用可能なプラットフォームと開発環境
 ---
-複数の開発環境から選ぶことが出来ます。
+複数のプラットフォームから選ぶことが出来ます。
 
 なお、ETロボコンの技術教育は**TOPPERS/EV3RT(C++言語）でのみ**実施します。どのプラットフォームで参加するかお悩みの場合、特にプライマリークラスへ参加される場合には、**まずはTOPPERS/EV3RTをお試しください**。
 
-開発環境        | OS | 言語    | 開発環境構築
+プラットフォーム        | OS | 言語    | 開発環境構築
 ---------------|----|--------|------------
 TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http://dev.toppers.jp/trac_user/ev3pf/wiki/WhatsEV3RT) *この先TOPPERSサイトとなります*
 mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows7/8](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
