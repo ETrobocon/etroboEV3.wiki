@@ -36,7 +36,7 @@ Copyright(C) 2014-2016 ETロボコン実行委員会, All rights reserved.
 
 EV3way-ET | HackEV
 -------|---------
-![EV3way](wiki/images/EV3way.png)[EV3way組立図](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET03.pdf) | !（参加者限定配布となります）
+![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3way-ET16.png)[EV3way-ET組立図](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET16.pdf) | ![HackEV](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L6_RC2.png)（参加者限定配布となります）
 
 
 上記モデルの組立には、以下のキットが必要です：
