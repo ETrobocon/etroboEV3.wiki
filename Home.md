@@ -52,4 +52,4 @@ EV3way-ET | HackEV
 サンプルプログラム
 ---
 走行体を動かすサンプルプログラムを用意しています。
-開発環境の構築が成功しているか、プログラムをコンパイルして動かしてみましょう。[more...](sample_program)
+開発環境の構築が成功しているか、プログラムをコンパイルして動かしてみましょう。[more...](https://github.com/ETrobocon/etroboEV3/tree/master/SampleCode)
