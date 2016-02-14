@@ -13,7 +13,7 @@ TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http:/
 mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows7/8](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
-※ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3rtサイトとなります*
+※ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります*
 
 ※印のプラットフォームは、二輪倒立振子ライブラリが提供されていないため、プライマリクラスには参加できません。
 
