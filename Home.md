@@ -1,17 +1,21 @@
-**※現在引っ越し中です、以下は昨年度の内容です※**
-
 ETロボコン　EV3開発環境構築ガイド
 ===
 
-開発環境構築
+利用可能なプラットフォームと開発環境
 ---
-複数の開発環境から選ぶことが出来ます。なお、ETロボコンの技術教育は**C++言語のみ**で実施する予定です。
+複数の開発環境から選ぶことが出来ます。
 
-開発環境        | OS | 言語    | パソコンOS
+なお、ETロボコンの技術教育は**TOPPERS/EV3RT(C++言語）でのみ**実施します。どのプラットフォームで参加するかお悩みの場合、特にプライマリークラスへ参加される場合には、**まずはTOPPERS/EV3RTをお試しください**。
+
+開発環境        | OS | 言語    | 開発環境構築
 ---------------|----|--------|------------
 TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http://dev.toppers.jp/trac_user/ev3pf/wiki/WhatsEV3RT) *この先TOPPERSサイトとなります*
+mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows7/8](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
+※ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3rtサイトとなります*
+
+※印のプラットフォームは、二輪倒立振子ライブラリが提供されていないため、プライマリクラスには参加できません。
 
 現状で各開発環境について分かっている課題と対処方法については[こちら](problem_and_coping)を参照してください。
 
@@ -28,11 +32,11 @@ ETロボコン参加を検討するために、走行体組立図を公開しま
 
 (ご不明な点は、[ETロボコン 本部事務局](http://www.etrobo.jp/)までお問合せください)
 
-Copyright(C) 2015 ETロボコン実行委員会, All rights reserved.
+Copyright(C) 2014-2016 ETロボコン実行委員会, All rights reserved.
 
-EV3way | ETrikeV
+EV3way-ET | HackEV
 -------|---------
-![EV3way](wiki/images/EV3way.png)[EV3way組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/EV3wayET03.pdf) | ![ETrikeV](wiki/images/ETrikeV.png)[ETrikeV組立図](https://sourceforge.net/p/etroboev3/wiki/Home/attachment/ETrikeVAlpha2.pdf)
+![EV3way](wiki/images/EV3way.png)[EV3way組立図](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET03.pdf) | !（参加者限定配布となります）
 
 
 上記モデルの組立には、以下のキットが必要です：
