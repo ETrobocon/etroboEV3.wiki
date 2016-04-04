@@ -3,7 +3,7 @@ ETロボコン　EV3開発環境構築ガイド
 
 利用可能なプラットフォームと開発環境
 ---
-複数のプラットフォームから選ぶことが出来ます。
+ETロボコン デベロッパー部門に出場可能な走行体のプラットフォームは、下記から選ぶことが出来ます。
 
 なお、ETロボコンの技術教育は**TOPPERS/EV3RT(C++言語）でのみ**実施します。どのプラットフォームで参加するかお悩みの場合、特にプライマリークラスへ参加される場合には、**まずはTOPPERS/EV3RTをお試しください**。
 
@@ -17,7 +17,9 @@ MonoBrick      | Linux | C#     | [Windows7/8/10](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
 ※ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります*
 
-※印のプラットフォームは、二輪倒立振子ライブラリが提供されていないため、プライマリクラスには参加できません。
+※印のプラットフォームは、「二輪倒立振子ライブラリ」が提供されていないため、プライマリクラスには参加できません。
+
+上表にないプラットフォームでの参加を希望する場合、競技規約の手順に従い、7月末までに参加者MLまで申請してください。その際、プライマリクラス必須の「二輪倒立振子ライブラリ」を準備する場合は、サンプルプログラムに含まれる[balancer.c](https://github.com/ETrobocon/etroboEV3/blob/master/SampleCode/EV3way_EV3RT_sample/sample_c4/balancer.c)またはその生成元である[MATLAB/Simulinkモデル](http://www.mathworks.com/matlabcentral/fileexchange/19147-nxtway-gs--self-balancing-two-wheeled-robot--controller-design)を移植してください。
 
 現状で各開発環境について分かっている課題と対処方法については[こちら](problem_and_coping)を参照してください。
 
