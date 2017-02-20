@@ -1,11 +1,11 @@
-# MonoBrick EV3開発環境構築ガイド(Windows7/8版) #
+# MonoBrick EV3開発環境構築ガイド(Windows7/8/10版) #
 2015/04/01
 
 <!--
 [TOC]
 -->
 
-LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick EV3開発環境があります。本書は、**Windows7/8**におけるMonoBrick EV3開発環境の構築方法を説明します。元の解説は http://www.monobrick.dk/software/ev3firmware/ ですので、こちらも参考にしてください。
+LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick EV3開発環境があります。本書は、**Windows7/8/10**におけるMonoBrick EV3開発環境の構築方法を説明します。元の解説は http://www.monobrick.dk/software/ev3firmware/ ですので、こちらも参考にしてください。
 
 ## 1.	7-Zipツールのインストール ##
 
