@@ -144,7 +144,9 @@ MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし�
 
 <img src="images/monobrick_win/gtk-4.png" width="500px">
 
-⑧	MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし、「Download Xamarin Studio」をクリックする。
+⑧	~~MonoDevelopのサイト http://www.monodevelop.com/download/ にアクセスし、「Download Xamarin Studio」をクリックする。~~
+Xamarin Studioの最新版では動作しませんので、6未満のバージョンを使用してください。
+ https://dl.xamarin.com/studio/Windows/XamarinStudio-5.7.0.660-0.msi
 
 <img src="images/monobrick_win/xamarin-2-1.png" width="500px">
 
