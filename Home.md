@@ -14,7 +14,7 @@ TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http:/
 mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows7/8](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8/10](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
-ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります* <br> *また、Pythonを用いてEV3way-ETを動作させる場合は、*[「ぱいそんフレンズ」公開のリポジトリ](https://github.com/ETRobocon2017-TeamD/balanc3r-for-ev3way-et)を参考にしてください。*
+ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります*<br /> *また、Pythonを用いてEV3way-ETを動作させる場合は、*<br /> *[「ぱいそんフレンズ」公開のリポジトリ](https://github.com/ETRobocon2017-TeamD/balanc3r-for-ev3way-et)を参考にしてください。*
 
 <!--
 ※印のプラットフォームは、「二輪倒立振子ライブラリ」が提供されていないため、プライマリークラスへの参加には下記の指示に従ってください。-->
