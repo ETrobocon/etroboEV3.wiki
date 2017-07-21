@@ -14,9 +14,12 @@ TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http:/
 mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows7/8](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8/10](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
-※ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります*
+ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/getting-started/) *この先ev3devサイトとなります*
 
-※印のプラットフォームは、「二輪倒立振子ライブラリ」が提供されていないため、プライマリークラスへの参加には下記の指示に従ってください。
+*また、Pythonを用いてEV3way-ETを動作させる場合は、*[「ぱいそんフレンズ」公開のリポジトリ](https://github.com/ETRobocon2017-TeamD/balanc3r-for-ev3way-et)を参考にしてください。*
+
+<!--
+※印のプラットフォームは、「二輪倒立振子ライブラリ」が提供されていないため、プライマリークラスへの参加には下記の指示に従ってください。-->
 
 上表にないプラットフォームでの参加を希望する場合、競技規約の手順に従い、7月末までに参加者MLまで申請してください。その際、プライマリークラス必須の「二輪倒立振子ライブラリ」を準備する場合は、サンプルプログラムに含まれる[balancer.c](https://github.com/ETrobocon/etroboEV3/blob/master/SampleCode/EV3way_EV3RT_sample/sample_c4/balancer.c)またはその生成元である[MATLAB/Simulinkモデル](http://www.mathworks.com/matlabcentral/fileexchange/19147-nxtway-gs--self-balancing-two-wheeled-robot--controller-design)を移植してください。
 
