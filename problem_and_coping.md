@@ -31,7 +31,7 @@ EV3RTのデフォルトでのBluetoothデバイス名は "Mindstorms EV3"、PIN�
 EV3RT β4以降でデバイス名とPINコードを変更する方法は、EV3RTのページの[FAQ](http://dev.toppers.jp/trac_user/ev3pf/wiki/FAQ#FAQ)の「Bluetooth 接続に関する質問」を参照してください。
 
 
-##デストラクタの問題##
+## デストラクタの問題 ##
 
 EV3RT では現状、グローバルや static に定義された C++ オブジェクトのデストラクタ実行に対応しておりません。
 
