@@ -41,20 +41,25 @@ ETロボコン参加を検討するために、走行体組立図を公開しま
 
 Copyright(C) 2014-2017 ETロボコン実行委員会, All rights reserved.
 
-EV3way-ET | HackEV
--------|---------
-![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3way-ET16.png)[EV3way-ET組立図](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET16.pdf) | ![HackEV](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L6_RC2.png)（参加者限定配布となります）
+EV3way-ET(~L7) | EV3way-ET(L8~) | HackEV
+-------|---------|---------
+![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3way-ET16.png)[(2017年までのモデル)](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET16.pdf) | ![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET18b.png)[(2018年以降のモデル)](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET18b.pdf) | ![HackEV](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L6_RC2.png)（参加者限定配布となります）
 
 
 上記モデルの組立には、以下のキットが必要です：
  * #45544「教育版レゴ マインドストームEV3 基本セット」 一式
  * #45502「EV3 インタラクティブサーボモーターL」 1個  
 　　　　　（基本セットに2個入っており、合計3個必要です）
- * 「ETロボコン用EV3アップグレードキット」 1セット  
-　　　　　（#9648「教育用レゴ マインドストームNXT 拡張セット」または  
-　　　　　　#9695「教育用レゴ マインドストームNXT 拡張セットV2」に入っている  
-　　　　　　87911「Tyre Φ81.6 X 15」が2個と2903「Rim Φ61.6 X 13.6」が2個セットになっています。  
-　　　　　　これらは、従前よりNXT走行体で利用されていたタイヤと同じものです。）
+ * 「ETロボコンキット」付属のタイヤとホイールのセット  
+ ●2017年までのモデル  
+　　　　　#9648「教育用レゴ マインドストームNXT 拡張セット」または  
+　　　　　#9695「教育用レゴ マインドストームNXT 拡張セットV2」に入っている  
+　　　　　87911「Tyre Φ81.6 X 15」が2個と2903「Rim Φ61.6 X 13.6」が2個。  
+　　　　　これらは、従前よりNXT走行体で利用されていたタイヤと同じものです。  
+ ●2018年以降のモデル  
+　　　　　#42063「BMW R1200GS Adventure」などに入っている  
+　　　　　11957「Motorcycle Tyre Φ100,6」が2個と88517「Motorcycle Rim Φ75」が2個。  
+　　　　　および6558「Connector Peg W.Friction 3M」が12本程度。  
 
 サンプルプログラム
 ---
