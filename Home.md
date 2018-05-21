@@ -10,7 +10,7 @@ ETロボコン デベロッパー部門に出場可能な走行体のプラッ�
 
 プラットフォーム        | OS | 言語    | 開発環境構築
 ---------------|----|--------|------------
-TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++ | [Windows/Mac/Linux](http://dev.toppers.jp/trac_user/ev3pf/wiki/WhatsEV3RT) *この先TOPPERSサイトとなります*
+TOPPERS/EV3RT  | TOPPERSリアルタイム | C, C++, mruby(等) | [Windows/Mac/Linux](http://dev.toppers.jp/trac_user/ev3pf/wiki/WhatsEV3RT) *この先TOPPERSサイトとなります*
 mruby on EV3RT + TECS  | TOPPERSリアルタイム | mruby | [Windows/Mac](http://www.toppers.jp/tecs.html#mruby_ev3rt) *この先TOPPERSサイトとなります*
 MonoBrick      | Linux | C#     | [Windows7/8/10](monobrick_win)
 leJOS EV3      | Linux | Java   | [Windows7/8/10](lejosev3_win)　[Mac](lejosev3_mac)
