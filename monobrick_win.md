@@ -74,27 +74,9 @@ LEGO Mindstorms EV3のC#言語プログラム開発環境として、MonoBrick E
 ## 3.    Mono for Windowsのインストール
 
 ①	Mono for Windowsのサイト http://www.mono-project.com/download/#download-win にアクセスします。
-Noteの注意書きにあるように、Visual C++ 2013 (x86) redistributableを先にインストールします。
-Microsoftのダウンロードセンター http://www.microsoft.com/ja-JP/download/details.aspx?id=40784 にアクセスし、Downloadをクリックする。
+⑤	「Download Mono 64-bit(no GTK#)」をクリックします。これを選択するとGTK#のインストールが不要になります。
 
-<img src="images/monobrick_win/vs2013.png" width="500px">
-
-②	「vcredist_x86.exe」を選択して「次へ」をクリックする。
-
-<img src="images/monobrick_win/vs2013-2.png" width="500px">
-
-③	ダウンロードした「vcredist_x86.exe」を実行する。
-「ライセンス条項…」を選択して「インストール」をクリックする。
-
-<img src="images/monobrick_win/vs2013-3.png" width="500px">
-
-④	セットアップが完了したら「閉じる」をクリックする。
-
-<img src="images/monobrick_win/vs2013-4.png" width="500px">
-
-⑤	Mono for Windowsサイト http://www.mono-project.com/download/#download-win に戻り、「Download Mono」をクリックする。
-
-<img src="images/monobrick_win/mono-1.png" width="500px">
+<img src="images/monobrick_win/monox64.png" width="500px">
 
 ⑥	ダウンロードした「mono-3.12.1-gtksharp-2.12.26-win32-0.msi」を実行する。
 「I agree…」を選択して、「Install」をクリックする。
