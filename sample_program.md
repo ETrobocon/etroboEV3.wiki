@@ -1,8 +1,6 @@
 サンプルプログラム
 ===
 
-### ※現在、2018年型のサンプルはTOPPERS/EV3RT版のみです。MonoBrick、leJOS EV3の開発環境版はしばらくお待ちください。
-
 EV3way-ET走行体についてサンプルプログラムを提供します。ETロボコン2017でEV3用として公式にサポートする開発環境、EV3RT、MonoBrick、leJOS EV3用のプログラムを用意しています。（mruby on EV3RT + TECSのサンプルプログラムは、配布パッケージに同梱されています。）
 
 [一括ダウンロード](https://github.com/ETrobocon/etroboEV3/archive/master.zip)した後、SampleCodeフォルダから使用する開発環境向けサンプルを選択して利用してください。
