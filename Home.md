@@ -39,7 +39,7 @@ ETロボコン参加を検討するために、走行体組立図を公開しま
 
 (ご不明な点は、[ETロボコン 本部事務局](http://www.etrobo.jp/)までお問合せください)
 
-Copyright(C) 2014-2018 ETロボコン実行委員会, All rights reserved.
+Copyright(C) 2014-2019 ETロボコン実行委員会, All rights reserved.
 
 EV3way-ET(~L7) | EV3way-ET(L8~) | HackEV
 -------|---------|---------
