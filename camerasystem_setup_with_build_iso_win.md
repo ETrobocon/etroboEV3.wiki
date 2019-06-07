@@ -8,8 +8,8 @@
 
 ## 構築済みのISOイメージファイルをダウンロード
 1. ISOイメージファイルをダウンロードする  
-  **※ISOイメージファイルは準備中です。公開までもうしばらくお待ちください。**
-
+  [ダウンロード（656MB）](https://docs.etrobo.jp/rules/camera-system-participant-2019-04-23.zip)
+  
 2. ZIPファイルを解凍する
 
 ## ISOイメージファイルをmicroSDに書き込む
