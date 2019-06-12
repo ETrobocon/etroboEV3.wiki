@@ -307,5 +307,5 @@ $ sudo systemctl enable isc-dhcp-server.service
 ## カメラ配信映像の確認
 Google Chrome又はFirefoxを立ち上げ、下記URLにアクセスすることでカメラ配信映像を確認します  
 ```
-http://198.168.11.100/?action=stream  
+http://192.168.11.100/?action=stream  
 ```
