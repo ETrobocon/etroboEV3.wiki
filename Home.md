@@ -26,11 +26,8 @@ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/gett
 
 走行体組立図
 ---
-**この内容は2019年度のものです。参考程度にご覧ください。**
-
 ETロボコン参加を検討するために、走行体組立図を公開します。
-なお、本モデルは競技に使用する **公式モデルではありません** ので、実際に出場する際には必ず参加者専用ページより公開される「EV3way-ET組み立て手順書」を熟読し、
-その指示に従ってください。
+なお、本モデルは競技に使用する **公式モデルではありません** ので、実際に出場する際には必ず参加者専用ページより公開される「組み立て手順書」を熟読し、その指示に従ってください。
 
 ご利用は以下に限ります。
 
@@ -43,9 +40,10 @@ ETロボコン参加を検討するために、走行体組立図を公開しま
 
 Copyright(C) 2014-2020 ETロボコン実行委員会, All rights reserved.
 
-EV3way-ET(~L7) | EV3way-ET(L8~) | HackEV
--------|---------|---------
-![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3way-ET16.png)[(2017年までのモデル)](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET16.pdf) | ![EV3way-ET](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET18b.png)[(2018年以降のモデル)](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/EV3wayET18b.pdf) | ![HackEV](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L6_RC2.png)（参加者限定公開となります）
+|HackEV(L8)|
+|:---:|
+|[<img src="https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L8.png" width=240 alt="HackEV">](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L8b.pdf)|
+|[(2018年モデル)](https://github.com/ETrobocon/etroboEV3/raw/master/BuildingInstructions/HackEV_L8b.pdf)|
 
 
 上記モデルの組立には、以下のキットが必要です：
