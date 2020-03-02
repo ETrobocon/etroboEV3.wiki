@@ -19,6 +19,8 @@ ev3dev | Linux | Python他 | [Windows/Mac/Linux](http://www.ev3dev.org/docs/gett
 
 上表にないプラットフォームでの参加や、プラットフォームへの改変も認められますが、全ての参加者が容易に利用できるよう公開または販売されている必要があります。詳細は競技規約でご確認ください。
 
+仮想シミュレーション環境として、「[TOPPERS/箱庭](https://qiita.com/kanetugu2018/items/0e521f4779cd680dab18)」も利用可能です。
+
 現状で各開発環境について分かっている課題と対処方法については[こちら](problem_and_coping)を参照してください。
 
 
