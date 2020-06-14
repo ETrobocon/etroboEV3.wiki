@@ -11,7 +11,7 @@ ETロボコン参加へのご検討時に参考として頂くため、評価版
 
 - etroboパッケージインストール前の動作環境構築手順
     - [[Windows 10|sim_win]]
-    - Mac
+    - [[macOS|sim_mac]]
     - Linux
 
 

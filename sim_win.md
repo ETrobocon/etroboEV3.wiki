@@ -1,6 +1,6 @@
 # etroboパッケージインストール前の動作環境構築手順（Windows 10）
 
-　TOPPERS/箱庭環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類あり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
+　etrobo環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類あり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
 
 - WSL1 … Windows Subsystem for Linux
 - WSL2 … Virtual Machine Platform
@@ -31,6 +31,16 @@
 　Windowsコマンドプロンプト（またはPowerShell）から「wsl」または「bash」と入力することによってUbuntu上のシェルを起動することも可能です。この場合、カレントディレクトリはWindowsでのカレントディレクトリがそのまま引き継がれます。
 
 　UbuntuからWindowsファイルシステムへのアクセスは「/mnt」を経由して行います。例えば「C:\」は「/mnt/c/」です。ただし、Linuxファイルシステム的なアクセス権の設定は無効になりますので注意してください。
+
+## Visual Studio Codeのインストール
+
+既にインストールされている場合は不要です。
+インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動するインストーラの指示に従ってください。
+
+インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
+
+その他、`C/C++`など、お好みで必要な拡張機能をインストールしましょう。
+このドキュメントの作成には、`Github Markdown Preview`と`Paste Image`を使用しています。GitHubのプライベートリポジトリでプロジェクト開発をする際に便利です。
 
 ## Visual Studio CodeでWSLを利用する
 
